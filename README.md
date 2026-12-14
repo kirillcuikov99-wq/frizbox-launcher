@@ -1,0 +1,1 @@
+# frizbox-launcher
